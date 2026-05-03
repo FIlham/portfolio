@@ -60,11 +60,11 @@ export const personalInfo = {
 export const skills: SkillCategory[] = [
 	{
 		category: "Frontend",
-		skills: [{ name: "React" }, { name: "TypeScript" }, { name: "Tailwind CSS" }, { name: "Next.js" }],
+		skills: [{ name: "React" }, { name: "TypeScript" }, { name: "Tailwind CSS" }, { name: "Next.js" }, { name: "Bootstrap" }],
 	},
 	{
 		category: "Backend",
-		skills: [{ name: "Node.js" }, { name: "Express" }, { name: "PostgreSQL" }, { name: "MongoDB" }, { name: "Hono" }, { name: "Elysia" }, { name: "Bun" }, { name: "Drizzle" }],
+		skills: [{ name: "Node.js" }, { name: "Express" }, { name: "PostgreSQL" }, { name: "MongoDB" }, { name: "Hono" }, { name: "Elysia" }, { name: "Bun" }, { name: "Drizzle" }, { name: "Laravel" }],
 	},
 	{
 		category: "Tools & Others",
@@ -94,6 +94,7 @@ export const techStack: TechCategory[] = [
 			{ name: "Bun", description: "JavaScript runtime" },
 			{ name: "Drizzle", description: "ORM" },
 			{ name: "Node.js", description: "JavaScript runtime" },
+			{ name: "Laravel", description: "PHP Framework" },
 		],
 	},
 ];
@@ -114,6 +115,15 @@ export const certifications: Certification[] = [
 ];
 
 export const projects: Project[] = [
+	{
+		id: "proj-321",
+		title: "Laraventry- Sistem Manajemen Inventori Laravel",
+		description: "Sistem manajemen inventori berbasis web yang dibangun dengan Laravel 13. Dirancang untuk mengelola produk, stok, gudang, supplier, dan kategori dalam satu platform yang aman dan mudah digunakan.",
+		techStack: ["Laravel", "Bootstrap", "MySQL"],
+		demoUrl: "https://github.com/FIlham/laraventry",
+		githubUrl: "https://github.com/filham/laraventry",
+		imageUrl: "/laraventry.png",
+	},
 	{
 		id: "proj-1",
 		title: "Ngembal - Social-media-like web app",
